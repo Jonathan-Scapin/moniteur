@@ -1,0 +1,17 @@
+[package]
+name = "moniteur"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Moteur OpenGL (glow) : bien moins de mémoire vidéo que wgpu, le choix par défaut.
+eframe = { version = "0.38.1", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+ksni = { version = "0.4", features = ["blocking"] }
+libc = "0.2.192"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+strip = true
+panic = "abort"

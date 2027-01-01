@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Moniteur
+Comment=Utilisation et températures des composants
+Exec=@BIN@
+Icon=moniteur
+Terminal=false
+Categories=System;Monitor;
+StartupWMClass=moniteur
