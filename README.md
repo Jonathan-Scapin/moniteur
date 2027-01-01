@@ -103,3 +103,7 @@ cargo test
 - Les sondes de carte mère (`gigabyte_wmi`) et des puces réseau (`r8169`, `mt7921`) correspondent à la machine de développement ; ailleurs, les lignes absentes ne s'affichent simplement pas.
 - La consommation du processeur n'est pas affichée : Linux exige les droits administrateur pour la lire.
 - Sous Wayland, l'app ne peut pas choisir sur quel écran s'ouvrir.
+
+## Licence
+
+[MIT](LICENSE) : reprenez, modifiez et redistribuez le code librement, en gardant la mention de copyright.

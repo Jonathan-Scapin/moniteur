@@ -2,6 +2,7 @@
 name = "moniteur"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
 
 [dependencies]
 # Moteur OpenGL (glow) : bien moins de mémoire vidéo que wgpu, le choix par défaut.
